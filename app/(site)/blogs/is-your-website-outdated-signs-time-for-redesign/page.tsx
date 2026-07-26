@@ -78,7 +78,7 @@ export default function IsYourWebsiteOutdatedBlogPage() {
     headline: "Is Your Website Outdated? Signs It's Time for a Redesign",
     description:
       "Not sure if your website needs a redesign or just a few fixes? Here are the clearest signs your website is outdated and costing you customers.",
-    author: { "@type": "Person", name: "Taha Awan", url: "https://www.vertexiaagency.com/leadership" },
+    author: { "@type": "Organization", name: "Vertexia Team", url: "https://www.vertexiaagency.com/author/vertexia-team" },
     publisher: {
       "@type": "Organization",
       name: "Vertexia",
@@ -294,8 +294,8 @@ export default function IsYourWebsiteOutdatedBlogPage() {
                 <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
                   <div>
                     <p className="text-xs uppercase tracking-[0.2em] font-semibold text-blue-600">Author</p>
-                    <h3 className="mt-1 text-2xl font-semibold text-slate-950">Vertexia</h3>
-                    <p className="text-sm text-slate-600">Founder & Web Strategy Lead at Vertexia</p>
+                    <h3 className="mt-1 text-2xl font-semibold text-slate-950"><Link href="/author/vertexia-team" className="text-slate-950 hover:text-blue-600 transition">Vertexia Team</Link></h3>
+                    <p className="text-sm text-slate-600">Web development, SEO, and design experts at Vertexia</p>
                   </div>
                   <Link href="/contact" className="inline-flex justify-center rounded-xl bg-blue-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-blue-700 shadow-sm">
                     Contact the Team

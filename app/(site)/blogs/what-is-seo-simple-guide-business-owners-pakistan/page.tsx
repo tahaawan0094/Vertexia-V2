@@ -83,7 +83,7 @@ export default function WhatIsSeoGuide() {
     headline: "What Is SEO? A Simple Guide for Business Owners in Pakistan",
     description:
       "New to SEO? This simple guide explains what SEO is, how Google ranks websites, and why it matters for businesses in Pakistan â€” no technical jargon.",
-    author: { "@type": "Person", name: "Taha Awan", url: "https://www.vertexiaagency.com/leadership" },
+    author: { "@type": "Organization", name: "Vertexia Team", url: "https://www.vertexiaagency.com/author/vertexia-team" },
     publisher: {
       "@type": "Organization",
       name: "Vertexia",

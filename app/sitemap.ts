@@ -31,6 +31,7 @@ const routes = [
   "/thank-you",
   "/website-examples",
   "/what-is-vertexia",
+  "/author/vertexia-team",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
